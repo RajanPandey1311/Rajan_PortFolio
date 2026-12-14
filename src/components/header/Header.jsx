@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import CV from '../../assets/Rajan_Resume_2026.pdf';
+// import CV from '../../assets/Rajan_Resume_2026.pdf';
 import ME from '../../assets/rajan-hero-portrait.jpg';
 import './header.css';
 
