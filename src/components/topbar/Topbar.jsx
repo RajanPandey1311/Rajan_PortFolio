@@ -59,13 +59,13 @@ const Topbar = () => {
               {link.label}
             </a>
           ))}
-          <a
+          {/* <a
             href="#contact"
             className="btn btn-primary topbar__hire-btn-mobile"
             onClick={() => handleNavClick('#contact')}
           >
             Hire Me
-          </a>
+          </a> */}
         </div>
 
         <div className="topbar__right">
